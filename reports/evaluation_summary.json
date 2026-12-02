@@ -1,0 +1,74 @@
+{
+  "tokenization_stats": {
+    "train": {
+      "num_samples": 6000,
+      "mean_tokens": 29.27,
+      "p95_tokens": 42.0,
+      "max_tokens": 104,
+      "truncation_rate_pct": 0.033,
+      "unk_rate_pct": 0.0
+    },
+    "validation": {
+      "num_samples": 1500,
+      "mean_tokens": 29.45,
+      "p95_tokens": 43.0,
+      "max_tokens": 63,
+      "truncation_rate_pct": 0.0,
+      "unk_rate_pct": 0.0
+    },
+    "test": {
+      "num_samples": 3000,
+      "mean_tokens": 23.83,
+      "p95_tokens": 36.0,
+      "max_tokens": 49,
+      "truncation_rate_pct": 0.0,
+      "unk_rate_pct": 0.3189
+    }
+  },
+  "bert_test_metrics": {
+    "accuracy": 0.5987,
+    "macro_precision": 0.6148,
+    "macro_recall": 0.6208,
+    "macro_f1": 0.6001,
+    "weighted_precision": 0.6297,
+    "weighted_recall": 0.5987,
+    "weighted_f1": 0.5931,
+    "per_class": {
+      "Negative": {
+        "precision": 0.5217,
+        "recall": 0.7938,
+        "f1": 0.6296,
+        "support": 970
+      },
+      "Neutral": {
+        "precision": 0.7082,
+        "recall": 0.4669,
+        "f1": 0.5628,
+        "support": 1450
+      },
+      "Positive": {
+        "precision": 0.6144,
+        "recall": 0.6017,
+        "f1": 0.608,
+        "support": 580
+      }
+    },
+    "confusion_matrix": [
+      [
+        770,
+        151,
+        49
+      ],
+      [
+        603,
+        677,
+        170
+      ],
+      [
+        103,
+        128,
+        349
+      ]
+    ]
+  }
+}

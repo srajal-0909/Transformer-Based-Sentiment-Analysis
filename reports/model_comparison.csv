@@ -1,0 +1,4 @@
+model,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+TF-IDF + LogReg,0.54,0.5255,0.5409,0.5304,0.5412
+Frozen BERT + Probe,0.585,0.5869,0.5999,0.5802,0.5808
+Fine-Tuned BERT,0.5987,0.6148,0.6208,0.6001,0.5931
